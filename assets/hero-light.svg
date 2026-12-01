@@ -20,7 +20,7 @@ text{font:14px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation 
 <path d="M.5 10.5a10 10 0 0 1 10-10h799a10 10 0 0 1 10 10v26h-819z" fill="#f6f8fa"/>
 <line x1=".5" y1="36.5" x2="819.5" y2="36.5" stroke="#d0d7de"/>
 <circle cx="20" cy="18" r="6" fill="#c48f8a"/><circle cx="40" cy="18" r="6" fill="#c9b48a"/><circle cx="60" cy="18" r="6" fill="#9bb59b"/>
-<text x="410.0" y="22" text-anchor="middle" class="title">~/WISE-API   (upstream, UC Berkeley)</text>
+<text x="410.0" y="22" text-anchor="middle" class="title">~/WISE-API</text>
 <clipPath id="c"><rect x="1" y="37" width="818" height="430"/></clipPath>
 <g clip-path="url(#c)">
 <text x="24" y="66" class="o" style="animation-delay:0.60s"><tspan class="p">$ </tspan><tspan class="t">./mvnw package</tspan></text>
@@ -35,7 +35,7 @@ text{font:14px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation 
 <text x="24" y="264" class="o" style="animation-delay:4.76s"><tspan class="bad"># for a group in a run they did not own</tspan></text>
 <text x="24" y="308" class="o" style="animation-delay:5.03s"><tspan class="p">$ </tspan><tspan class="t">git apply re-check-run-ownership.patch</tspan></text>
 <rect class="cover" x="41.2" y="294" width="820" height="22" style="animation:type11 1.33s steps(38) 5.23s both"/>
-<text x="24" y="330" class="o" style="animation-delay:7.01s"><tspan class="m">  # PR #325, merged upstream</tspan></text>
+<text x="24" y="330" class="o" style="animation-delay:7.01s"><tspan class="m">  # PR #325, merged</tspan></text>
 <text x="24" y="352" class="o" style="animation-delay:7.13s"><tspan class="p">$ </tspan><tspan class="t">./mvnw package</tspan></text>
 <rect class="cover" x="41.2" y="338" width="820" height="22" style="animation:type13 0.49s steps(14) 7.33s both"/>
 <text x="24" y="374" class="o" style="animation-delay:8.27s"><tspan class="ok">  BUILD SUCCESS</tspan></text>

@@ -32,7 +32,7 @@ SCRIPT = [
     ("out", [("bad", "# for a group in a run they did not own")]),
     ("gap", []),
     ("cmd", [("p", "$ "), ("t", "git apply re-check-run-ownership.patch")]),
-    ("out", [("m", "  # PR #325, merged upstream")]),
+    ("out", [("m", "  # PR #325, merged")]),
     ("cmd", [("p", "$ "), ("t", "./mvnw package")]),
     ("out", [("ok", "  BUILD SUCCESS")]),
     ("gap", []),
@@ -102,7 +102,7 @@ text{{font:{FONT}px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Libera
 <path d="M.5 10.5a10 10 0 0 1 10-10h{W - 21}a10 10 0 0 1 10 10v{BAR_H - 10}h-{W - 1}z" fill="{c["bar"]}"/>
 <line x1=".5" y1="{BAR_H + .5}" x2="{W - .5}" y2="{BAR_H + .5}" stroke="{c["border"]}"/>
 {"".join(f'<circle cx="{20 + 20 * i}" cy="18" r="6" fill="{dot}"/>' for i, dot in enumerate(c["dots"]))}
-<text x="{W / 2}" y="22" text-anchor="middle" class="title">~/WISE-API   (upstream, UC Berkeley)</text>
+<text x="{W / 2}" y="22" text-anchor="middle" class="title">~/WISE-API</text>
 <clipPath id="c"><rect x="1" y="{BAR_H + 1}" width="{W - 2}" height="{h - BAR_H - 2}"/></clipPath>
 <g clip-path="url(#c)">
 {chr(10).join(body)}
