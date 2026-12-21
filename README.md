@@ -47,8 +47,8 @@ NTNU Outstanding Student Award · Academic Excellence Award · NTNU Programming 
 
 <table>
   <tr>
-    <td align="center" width="150"><h3>28</h3>upstream PRs</td>
-    <td><b>28 pull requests merged upstream</b> into UC Berkeley's <a href="https://github.com/WISE-Community">WISE</a> platform (17 in WISE-API, 11 in WISE-Client): access control and sign-in security (8), sessions and real-time connections (7), lesson authoring and project data (6), classroom features (4), and tests (3), shipped in the project's regular releases</td>
+    <td align="center" width="150"><h3>39</h3>upstream PRs</td>
+    <td><b>39 pull requests merged upstream</b> into UC Berkeley's <a href="https://github.com/WISE-Community">WISE</a> platform (17 in WISE-API, 22 in WISE-Client): access control and sign-in security (8), sessions and real-time connections (10), lesson authoring and project data (10), classroom features (8), and tests (3), shipped in the project's regular releases</td>
   </tr>
   <tr>
     <td align="center"><h3>ICCE 2026</h3>first author</td>
@@ -141,7 +141,7 @@ NTNU Outstanding Student Award · Academic Excellence Award · NTNU Programming 
 
 *Sole developer and operator on the university side for NTNU's deployment of UC Berkeley's WISE science-learning platform, which serves secondary-school science classes in Taiwan. (Private repos under [WISE-NTNU-Community](https://github.com/WISE-NTNU-Community).)*
 
-Took over the platform in July 2026 and, over 41 active days, brought 15 repositories under version control, built 3 CI/CD pipelines, and built an administration dashboard with 953 backend and 446 frontend tests. Problems found along the way that also affected upstream were fixed at the source: 28 pull requests reviewed and merged by Berkeley's maintainers, including administrator-only enforcement that stopped researchers from granting themselves the administrator role ([#322](https://github.com/WISE-Community/WISE-API/pull/322)), a fix that stopped any teacher from resetting any account's password, administrators included ([#332](https://github.com/WISE-Community/WISE-API/pull/332)), a fix so that pressing Enter to pick a Chinese input-method candidate no longer posts an unfinished comment ([#2397](https://github.com/WISE-Community/WISE-Client/pull/2397)), and atomic project saves that prevent corrupted project files under rapid editing ([#358](https://github.com/WISE-Community/WISE-API/pull/358)).
+Took over the platform in July 2026 and, over 41 active days, brought 15 repositories under version control, built 3 CI/CD pipelines, and built an administration dashboard with 953 backend and 446 frontend tests. Problems found along the way that also affected upstream were fixed at the source: 39 pull requests reviewed and merged by Berkeley's maintainers, including administrator-only enforcement that stopped researchers from granting themselves the administrator role ([#322](https://github.com/WISE-Community/WISE-API/pull/322)), a fix that stopped any teacher from resetting any account's password, administrators included ([#332](https://github.com/WISE-Community/WISE-API/pull/332)), a fix so that pressing Enter to pick a Chinese input-method candidate no longer posts an unfinished comment ([#2397](https://github.com/WISE-Community/WISE-Client/pull/2397)), and atomic project saves that prevent corrupted project files under rapid editing ([#358](https://github.com/WISE-Community/WISE-API/pull/358)). Each fix ships with a test shown to fail without it and, where the behavior is visible, a reproduction on a staging deployment.
 
 **Stack:** Java · Spring Boot · Angular · FastAPI · Next.js · PostgreSQL · MySQL · Docker · GitHub Actions
 
@@ -183,7 +183,7 @@ LLM inference gateway with an OpenAI-compatible API, a management control plane,
 <details>
 <summary><strong>Collaboration</strong></summary>
 
-- **WISE upstream**: authored 28 pull requests that Berkeley's maintainers reviewed and merged across two repositories
+- **WISE upstream**: authored 39 pull requests that Berkeley's maintainers reviewed and merged across two repositories
 - **Fishbone Cave**: worked inside a colleague's project structure and agreed feature boundaries with the owner during a four-day sprint
 - **NOJ**: contributed to a multi-developer production codebase used by CS courses
 
@@ -240,7 +240,7 @@ Reach me at [cw.huang.work@gmail.com](mailto:cw.huang.work@gmail.com).
 
 ---
 
-*Last updated: 2026-12-01*
+*Last updated: 2026-12-21*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:56708a%2C100:0d1117&section=footer" />
